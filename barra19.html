@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Barra Metabolismo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .box {
+      max-width: 520px;
+      margin: 20px auto;
+    }
+    .label {
+      font-size: 14px;
+      color: #d32f2f;
+      margin-bottom: 6px;
+    }
+    .bar-bg {
+      width: 100%;
+      height: 14px;
+      background: #e0e0e0;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      background: #e53935;
+      transition: width 1.5s ease;
+    }
+    .text {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <div class="label">
+      <strong>Metabolismo actual (SIN el Truco del Limón)</strong> — 19%
+    </div>
+
+    <div class="bar-bg">
+      <div id="bar" class="bar-fill"></div>
+    </div>
+
+    <div class="text">
+      Tu metabolismo está funcionando solo al <strong>19%</strong> de su capacidad,
+      lo que puede hacerte sentir cansada y sin energía.
+    </div>
+  </div>
+
+  <script>
+    setTimeout(function () {
+      document.getElementById("bar").style.width = "19%";
+    }, 300);
+  </script>
+
+</body>
+</html>
